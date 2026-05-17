@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="SWING_CONTROLES.Springboard">
+  <grid id="27dc6" binding="panel1" default-binding="true" layout-manager="BorderLayout" hgap="0" vgap="0">
+    <constraints>
+      <xy x="20" y="20" width="515" height="400"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <grid id="e6190" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+        <constraints border-constraint="South"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="afe07" class="javax.swing.JCheckBox" binding="chkSeleccionar">
+            <constraints/>
+            <properties>
+              <text value="Aceptar condiciones"/>
+            </properties>
+          </component>
+          <component id="fd789" class="javax.swing.JButton" binding="btnAccion">
+            <constraints/>
+            <properties>
+              <text value="Generar Accion"/>
+            </properties>
+          </component>
+          <component id="36940" class="javax.swing.JButton" binding="btnVentana">
+            <constraints/>
+            <properties>
+              <text value="Nueva Ventana"/>
+            </properties>
+          </component>
+          <component id="b90e9" class="javax.swing.JButton" binding="btnSalir">
+            <constraints/>
+            <properties>
+              <text value="Salir"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <grid id="6e3a8" binding="holi" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+        <constraints border-constraint="Center"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="389ec" class="javax.swing.JRadioButton" binding="madridRadioButton" default-binding="true">
+            <constraints/>
+            <properties>
+              <text value="Madrid"/>
+            </properties>
+          </component>
+          <component id="7632c" class="javax.swing.JRadioButton" binding="barcelonaRadioButton" default-binding="true">
+            <constraints/>
+            <properties>
+              <text value="Barcelona"/>
+            </properties>
+          </component>
+          <component id="8c858" class="javax.swing.JRadioButton" binding="valenciaRadioButton" default-binding="true">
+            <constraints/>
+            <properties>
+              <text value="Valencia"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <grid id="4292e" binding="Combo" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+        <constraints border-constraint="North"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="9b908" class="javax.swing.JComboBox" binding="cmbCapitales">
+            <constraints/>
+            <properties/>
+          </component>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
